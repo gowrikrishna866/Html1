@@ -1,0 +1,112 @@
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      width: 350px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    
+    .subtitle {
+      font-size: 14px;
+      color: gray;
+    }
+
+    h2 {
+      margin: 10px 0 20px;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: 1px solid #dddddd;
+      border-radius: 6px;
+    }
+
+    .options {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin: 10px 0;
+    }
+
+    .options a {
+      text-decoration: none;
+      color: #3b82f6;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #3b82f6;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+
+    .google-btn {
+      margin-top: 10px;
+      background: white;
+      border: 1px solid #ddd;
+      color: black;
+    }
+
+    .footer {
+      font-size: 13px;
+      margin-top: 15px;
+    }
+
+    .footer a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <p class="subtitle">Please enter your details</p>
+    <h2>Welcome back</h2>
+
+    <input type="email" placeholder="Email address">
+    <input type="password" placeholder="Password">
+
+    <div class="options">
+      <a >Forgot password</a>
+    </div>
+
+    <button>Sign in</button>
+    <button class="google-btn">Sign in with Google</button>
+
+    <div class="footer">
+      Don't have an account? <a href="#">Sign up</a>
+    </div>
+  </div>
+
+</body>
+</html>
